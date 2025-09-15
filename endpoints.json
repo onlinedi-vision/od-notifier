@@ -1,0 +1,16 @@
+{
+  "endpoints" : [
+    {
+      "url":"https://onlinedi.vision/api/version",
+      "method":"GET",
+      "body":"v0.0.1",
+      "code":"OK"
+    },
+    {
+      "url":"https://onlinedi.vision:7377/ping",
+      "method":"GET",
+      "body":"ping",
+      "code":"OK"
+    }
+  ]
+}
